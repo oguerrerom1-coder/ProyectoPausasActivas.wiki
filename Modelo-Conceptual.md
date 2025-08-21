@@ -1,5 +1,5 @@
 #### Modelo Conceptual
-* [Enunciado del proyecto]
+* Enunciado del proyecto
 
 El sedentarismo representa un problema de salud pública significativo entre la población universitaria, originado principalmente por las largas jornadas de estudio, clases y actividades académicas que implican extensos periodos de inactividad física. Esta falta de movimiento constante conlleva consecuencias negativas para la salud física y mental de los estudiantes, incrementando el riesgo de enfermedades cardiovasculares, sobrepeso y afectando negativamente su rendimiento académico.
 
