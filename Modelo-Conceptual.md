@@ -12,4 +12,4 @@ De acuerdo a esto, la aplicacion realizara las siguientes funciones:
 3. Identificacion de jornadas prolongadas de inactividad.
 4. Notificaciones al usuario con recomendaciones a realizar.
 
-* [Metodología](metodologia)
+Para poder realizar este proyecto se define con metodología Scrum con entrega de 3 Srint y reuniones cada tercer dia para validar los avances degun los cumplimientos a entregar.
