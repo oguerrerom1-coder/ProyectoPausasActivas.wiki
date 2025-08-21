@@ -1,8 +1,8 @@
 #### Análisis
 
-|Integrantes|Correo|Rol|
-|-|-|-|
-|Angel Eduardo Galeano Avila |agaleanoa@ucentral.edu.co|Desarrollador
-|Oscar Mauricio Guerrero Montaña|oguerrerom1@ucentral.edu.co|Desarrollador
+|Codigo|Descripción|Usuario|Rol|
+|-|-|-|-|
+|RQ-01|Eduardo Galeano Avila |agaleanoa@ucentral.edu.co|Desarrollador
+|RQ-01|  Mauricio Guerrero Montaña|oguerrerom1@ucentral.edu.co|Desarrollador
 
 + [Requerimientos](requerimientos)
