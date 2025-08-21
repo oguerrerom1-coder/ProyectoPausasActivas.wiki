@@ -1,4 +1,4 @@
 |Integrantes|Correo|Rol|
 |-|-|-|
 |Angel |correo|x
-|Oscar|Correo|y
+|Oscar Mauricio Guerrero Montaña|oguerrerom1@ucentral.edu.co|y
