@@ -21,10 +21,8 @@ RF8 | Mostrar al usuario un resumen y progreso en la reducción del sedentarismo
 Código | Nombre | Descripción resumida | Responsable
 -- | -- | -- | --
 HU001 | Registro en la aplicación | Como estudiante universitario quiero registrarme en la aplicación con mis datos
-personales y académicos para poder acceder a un plan personalizado que me ayude a
-prevenir la inactividad prolongada. | Angel
-HU002 | Configuración de horarios | Como estudiante universitario quiero ingresar mis horarios de clase y estudio para que la
-aplicación detecte momentos de mayor riesgo de inactividad. | x
+personales y académicos para poder acceder a un plan personalizado que me ayude a prevenir la inactividad prolongada. | Angel
+HU002 | Configuración de horarios | Como estudiante universitario quiero ingresar mis horarios de clase y estudio para que la aplicación detecte momentos de mayor riesgo de inactividad. | x
 HU003 |  |  | 
 RF4 | Almacenar y mostrar historial de actividad/inactividad del usuario. | Sistema | Estudiante universitario
 RF5 | Integrarse con APIs externas (clima) para mostrar información útil en tiempo real. | Sistema | Estudiante universitario
