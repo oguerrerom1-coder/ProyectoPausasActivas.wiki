@@ -16,7 +16,7 @@ RF8 | Mostrar al usuario un resumen y progreso en la reducción del sedentarismo
 
 #### Historias de usuario
 
-+ [Historias de usuario](Historias de usuario)
++ [Historias de usuario](historias de usuario)
 
 Código | Nombre | Descripción resumida | Responsable
 -- | -- | -- | --
