@@ -1,4 +1,4 @@
-xxxx
+Aplicación móvil dirigida a estudiantes que promueve las pausas activas.
 
 |Integrantes|Correo|Rol|
 |-|-|-|
