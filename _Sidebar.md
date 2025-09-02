@@ -1,3 +1,3 @@
 #### Modelo conceptual
-* [Enunciado del proyecto] (eunciado del proyeco)
-* Modelo conceptual (modelo concepual)
+* Enunciado del proyecto (Enunciado del proyeyo)
+* Modelo conceptual (Modelo conceptual)
