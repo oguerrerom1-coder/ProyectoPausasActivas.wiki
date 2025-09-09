@@ -1,4 +1,4 @@
-#### Historias de usuario
+**Historias de usuario**
 
 Código | Nombre | Descripción resumida | Responsable
 -- | -- | -- | --
