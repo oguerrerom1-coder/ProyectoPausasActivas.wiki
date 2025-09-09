@@ -1,4 +1,4 @@
-#### Historias de usuario
+#### Product Backlog
 
 Código | Nombre | PHU | Sprint 1 | Responsable
 -- | -- | -- | -- | --
