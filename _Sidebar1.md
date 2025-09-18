@@ -1,11 +1,11 @@
-#### Modelo Conceptual
+# Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 ---------
-#### Análisis
+# Análisis
 * [Requerimientos](requerimientos)
 * [Historias de usuario](Historias-de-Usuario)
 * [Backlog](backlog)
 ---------
-#### Desarrollo
-# Dailys
+# Desarrollo
+### Dailys
  * [Sprint 1](Sprint-1)
