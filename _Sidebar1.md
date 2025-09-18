@@ -6,5 +6,6 @@
 * [Historias de usuario](Historias-de-Usuario)
 * [Backlog](backlog)
 ---------
-#### Daily
-* [Sprint 1](Sprint-1)
+#### Desarrollo
+# Dailys
+## * [Sprint 1](Sprint-1)
