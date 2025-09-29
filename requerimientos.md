@@ -2,7 +2,7 @@
 
 Código | Descripción resumida | Rol | Usuario funcional
 -- | -- | -- | --
-| [RF1](RF1) | Permitir el registro e inicio de sesión con datos básicos (nombre, correo, contraseña, universidad). | Usuario | Estudiante universitario
+| [RF1](RF1) | Permitir el registro e inicio de sesión con datos básicos (nombre, correo, identificación, teléfono y contraseña,). | Usuario | Estudiante universitario
 | [RF2](RF2) | Permitir la gestión de perfil, incluyendo edición de información, horarios de clase y preferencias de notificaciones. | Usuario | Estudiante universitario
 | [RF3](RF3) | Permitir al usuario cerrar sesión de manera segura. | Usuario | Estudiante universitario
 | [RF4](RF4) | Almacenar y mostrar historial de actividad/inactividad del usuario. | Sistema | Estudiante universitario
