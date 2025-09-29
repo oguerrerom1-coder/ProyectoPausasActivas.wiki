@@ -24,4 +24,4 @@ Invitados:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU001](HU001) | Oscar Guerrero | Registro de usuario a BD | Adquisición de equipo de computo  | configuracion de nuevo computador con herramienta visual studio.
-| [HU001](HU001) | Angel Galeano | validacion de herramienta de programacion por facilidad de uso | no presento  | configuraciones basicas de lo que debe tener antes de hacer los desarrollos
+| [HU001](HU001) | Angel Galeano | validacion de herramienta de programacion por facilidad de uso | No tiene  | configuraciones basicas de lo que debe tener antes de hacer los desarrollos
