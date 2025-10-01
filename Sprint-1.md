@@ -8,7 +8,7 @@ Asistentes:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU001](HU001) | Oscar Guerrero | Configuración de herramienta Android Studio con framework Flutter,lenguaje dart| cambio de herramienta a Android estudio y aprendizaje del como usarla y configurarla | verificación de registro en bases de datos 
-| [HU001](HU001) | Ángel Galeano | Codificación en Android Studio del proyecto para configuración del  front-end de las ventanas de comenzar, registro e inicio de sección, porque esta herramienta es mas intuitiva para desarrollar | No tiene | Validar que las acciones del back-End queden correctamente ejecutadas
+| [HU001](HU001) | Ángel Galeano | Codificación en Android Studio del proyecto para configuración del  front-end de las ventanas de comenzar, registro e inicio de sección, porque esta herramienta es mas intuitiva para desarrollar | No tiene | Recibir la información del usuario para su respectivo registro en la aplicación.
 
 
 #### Daily No. 1
