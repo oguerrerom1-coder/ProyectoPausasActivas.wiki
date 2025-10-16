@@ -16,7 +16,7 @@ Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Ángel Galeano | Se crea un nuevo archivo en sprinboot para la configuracion de la base de datos en postgreSQL (render)  |   | 
+| [HU001](HU001) | Ángel Galeano | Se crea un nuevo archivo en sprinboot para la configuracion de la base de datos en postgreSQL (render)  | Se muestra errores de configuracion cuando se conecta con android studio  | Se realizara las configuraciones correspondientes para que quede conectada la app con postgreSQL(Render)
 
 #### Daily No. 3
 
