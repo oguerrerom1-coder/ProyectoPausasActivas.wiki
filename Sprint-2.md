@@ -32,7 +32,7 @@ Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube | presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicinlaes y solicitar ayuda por si algo se paso por alto.
+| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube para que se pueda utilizar potsgres porque estabamos usab¿ndo firebase | presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicinlaes.
 
 #### Daily No. 2
 
@@ -43,7 +43,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU006](HU006) | Oscar Guerrero | Configuración para que tome los sensores del celular | solo esta tomando movimientos de giroscopio que son "bruscos" mas aun no toma el acelerometro | verificación de registro en bases de datos 
+| [HU006](HU006) | Oscar Guerrero | Configuración para que tome los sensores del celular | solo esta tomando movimientos de giroscopio que son "bruscos" mas aun no toma el acelerometro | verificación de configuracionpara que tome sensores de movimiento y traslado de punto A a punto B
 | [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes que cambian muy rapido | Verificar si hay forma de generar mensajes de mayor lapso.
 
 Deuda técnica
@@ -63,7 +63,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU006](HU006) | Oscar Guerrero |  |  | se iniciaria 
+| [HU006](HU006) | Oscar Guerrero |  |  | Se iniciara a realizar historia de usuario 
 | [HU004](HU004) | Ángel Galeano |  |  | Se iniciara a realizar historia de usuario
 
 Deuda técnica
