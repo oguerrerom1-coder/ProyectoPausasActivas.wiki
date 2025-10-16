@@ -11,7 +11,7 @@ Código | Nombre | PHU | Sprint 1 | Responsable
 | [HU007](HU007) | Recomendaciones de pausas activas | XL |  | S/D
 
 
-#### Sprint Backlog (ajustando)
+#### Sprint Backlog 1
 
 Código | Nombre | PHU | Sprint 1 | Responsable
 -- | -- | -- | -- | --
