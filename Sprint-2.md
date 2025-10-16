@@ -44,7 +44,7 @@ Asistentes:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU006](HU006) | Oscar Guerrero | Configuración para que tome los sensores del celular | solo esta tomando movimientos de giroscopio que son "bruscos" mas aun no toma elacelerometro | verificación de registro en bases de datos 
-| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes pero son de muy corto tiempo | Verificar si hay forma de generar mensajes de mayor lapso.
+| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes que cambian muy rapido | Verificar si hay forma de generar mensajes de mayor lapso.
 
 Deuda técnica
 
