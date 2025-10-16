@@ -9,7 +9,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU006](HU006) | Oscar Guerrero | Toma las cofiguraciones del acelerometro sólo si son movimientos rápidos  | Aún no toma los datos si el movimiento es lento | Validar si se pueden tomar en movimientos lentos. 
+| [HU006](HU006) | Oscar Guerrero | Toma las configuraciones del acelerometro sólo si se hacen movimientos rápidos  | Aún no toma los datos si el movimiento es lento | Validar si se pueden tomar en movimientos lentos. 
 | [HU004](HU004) | Ángel Galeano | Se realizo la configuracion de la app para que muestre mensajes de alerta por inactividad  | No se muestra si los mensajes de alerta fuera de la aplicacion | Validar configuraciones adicionales para que se puedan mostrar los mensajes de alerta fuera de la aplicacion
 
 Deuda técnica
