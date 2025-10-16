@@ -1,43 +1,49 @@
 #### Daily No. 4
 
-Fecha y hora: 16-10-2025 :00 am
+Fecha y hora: 16-10-2025 10:30 am
+
 Asistentes:
+
 * Oscar Guerrero (desarrollador)
 * Ángel Galeano (desarrollador)
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU006](HU006) | Oscar Guerrero |  |  |  
-| [HU004](HU004) | Ángel Galeano |  |  | 
+| [HU006](HU006) | Oscar Guerrero | Toma las cofiguraciones del acelerometro sólo si son movimientos rápidos  | Aún no toma los datos si el movimiento es lento | Validar si se pueden tomar en movimientos lentos. 
+| [HU004](HU004) | Ángel Galeano | Se realizo la configuracion de la app para que muestre mensajes de alerta por inactividad  | No se muestra si los mensajes de alerta fuera de la aplicacion | Validar configuraciones adicionales para que se puedan mostrar los mensajes de alerta fuera de la aplicacion
 
 Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Oscar Guerrero |  |   | 
+| [HU001](HU001) | Ángel Galeano | Se crea un nuevo archivo en sprinboot para la configuracion de la base de datos en postgreSQL (render)  |   | 
 
 #### Daily No. 3
 
 Fecha y hora: 14-10-2025 10:00 pm
+
 Asistentes:
+
 * Oscar Guerrero (desarrollador)
 * Ángel Galeano (desarrollador)
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU006](HU006) | Oscar Guerrero | No se continuo |  | se valiara aceletrometro al terminara de solucionar deuda técnica 
+| [HU006](HU006) | Oscar Guerrero | No se continuo |  | se valiara documentacion y configuracion del aceletrometro mientras se apoya la deuda técnica 
 | [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad| no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
 
 Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube para que se pueda utilizar potsgres porque estabamos usab¿ndo firebase | presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicinlaes.
+| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube para que se pueda utilizar potsgres porque estabamos usando firebase | Presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicinlaes.
 
 #### Daily No. 2
 
 Fecha y hora: 1-10-2025 8:15 pm
+
 Asistentes:
+
 * Oscar Guerrero (desarrollador)
 * Ángel Galeano (desarrollador)
 
