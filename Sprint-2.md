@@ -26,7 +26,7 @@ Asistentes:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU006](HU006) | Oscar Guerrero | No se continuo |  | se valiara aceletrometro al terminara de solucionar deuda técnica 
-| [HU004](HU004) | Ángel Galeano | se intenta configurar para que muestre mensajes fuera de la app | no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
+| [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad| no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
 
 Deuda técnica
 
