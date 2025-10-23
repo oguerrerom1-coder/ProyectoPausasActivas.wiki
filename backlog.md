@@ -1,10 +1,10 @@
 #### Product Backlog Arreglar
 
-Código | Nombre | PHU | Sprint 1 | Responsable
--- | -- | -- | -- | --
-| [HU001](HU001) | Registro en la aplicación | L | X | 
-| [HU002](HU002) | Inicio de sesión | L | X | 
-| [HU003](HU003) | Configuración de horarios | XL | X | 
+Código | Nombre | PHU 
+-- | -- | -- 
+| [HU001](HU001) | Registro en la aplicación | L |  
+| [HU002](HU002) | Inicio de sesión | L | 
+| [HU003](HU003) | Configuración de horarios | XL | 
 | [HU004](HU004) | Notificaciones de inactividad | L |  
 | [HU005](HU005) | Registro de actividad física | XL |  
 | [HU006](HU006) | Reportes de progreso | XL |  
@@ -15,10 +15,10 @@ Código | Nombre | PHU | Sprint 1 | Responsable
 
 Código | Nombre | PHU | Sprint 1 | Responsable
 -- | -- | -- | -- | --
-| [HU001](HU001) | Registro en la aplicación | L | X | Oscar
-| [HU002](HU002) | Configuración de horarios | XL | X | Angel
-| [HU003](HU003) | Notificaciones de inactividad | M |  | Oscar
-| [HU004](HU004) | Registro de actividad física | L |  | S/D
-| [HU005](HU005) | Uso del giroscopio y acelerómetro | XXL |  | S/D
-| [HU006](HU006) | Reportes de progreso | XL |  | S/D
-| [HU007](HU007) | Recomendaciones de pausas activas | XL |  | S/D
+| [HU001](HU001) | Registro en la aplicación | L | X | 
+| [HU002](HU002) | Inicio de sesión | L | X | 
+| [HU003](HU003) | Configuración de horarios | XL | X | 
+| [HU004](HU004) | Notificaciones de inactividad | L |  
+| [HU005](HU005) | Registro de actividad física | XL |  
+| [HU006](HU006) | Reportes de progreso | XL |  
+| [HU007](HU007) | Recomendaciones de pausas activas | XL |  
