@@ -9,3 +9,4 @@ Código | Nombre | Descripción resumida
 | [HU005](HU005) | Registro de actividad física | Como estudiante universitario quiero registrar las actividades físicas que realizó para llevar un control de mi progreso y mejorar mis hábitos.
 | [HU006](HU006) | Reportes de progreso | Como estudiante universitario quiero visualizar reportes semanales de mi actividad e inactividad para conocer mi avance y mejorar mi disciplina.
 | [HU007](HU007) |  Recomendaciones de pausas activas | Como estudiante universitario quiero recibir recomendaciones de pausas activas y ejercicios breves para mejorar mi bienestar físico y prevenir los efectos del sedentarismo.
+| [HU008](HU008) |  Modificacion de cuenta | Como usuario deseo poder modificar la informacion que ya tengo reistrada.
