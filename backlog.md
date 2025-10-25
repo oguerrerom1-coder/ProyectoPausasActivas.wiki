@@ -9,6 +9,7 @@ Código | Nombre | PHU
 | [HU005](HU005) | Registro de actividad física | XL |  
 | [HU006](HU006) | Reportes de progreso | XL |  
 | [HU007](HU007) | Recomendaciones de pausas activas | XL |  
+| [HU008](HU008) | Modificacion de cuenta | XL | 
 
 
 #### Sprint Backlog 1
@@ -23,6 +24,7 @@ Código | Nombre | PHU | Sprint 1 | Responsable
 Código | Nombre | PHU | Sprint 2 | Responsable
 -- | -- | -- | -- | --
 | [HU004](HU004) | Notificaciones de inactividad | XXL | X | Angel/Oscar 
+| [HU008](HU008) | Modificacion de cuenta | XL | X | Angel/Oscar
 
 #### Sprint Backlog 3
 
