@@ -23,8 +23,8 @@ Código | Nombre | PHU | Sprint 1 | Responsable
 
 Código | Nombre | PHU | Sprint 2 | Responsable
 -- | -- | -- | -- | --
-| [HU004](HU004) | Notificaciones de inactividad | XXL | X | Angel/Oscar 
-| [HU008](HU008) | Modificacion de cuenta | XL | X | Angel/Oscar
+| [HU004](HU004) | Notificaciones de inactividad | XXL | X | Oscar 
+| [HU008](HU008) | Modificacion de cuenta | XL | X | Angel
 
 #### Sprint Backlog 3
 
