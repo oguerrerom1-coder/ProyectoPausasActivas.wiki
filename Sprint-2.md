@@ -9,8 +9,8 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU004](HU004) | Oscar Guerrero | Toma las configuraciones del acelerometro sólo si se hacen movimientos rápidos  | Aún no toma los datos si el movimiento es lento y por eso ni da notificaciones | Validar si se pueden tomar en movimientos lentos. 
-| [HU004](HU004) | Ángel Galeano | Se realizo la configuracion de la app para que muestre mensajes de alerta por inactividad  | No se muestra si los mensajes de alerta fuera de la aplicacion | Validar configuraciones adicionales para que se puedan mostrar los mensajes de alerta fuera de la aplicacion
+| [HU008](HU008) | Oscar Guerrero | verificacion de configuracunes de edicion de cuenta ya realizadas previamente y los apoyo a la HU004 | no se presento inconvenientes | apoyar deuda técnica  
+| [HU004](HU004) | Ángel Galeano | Se realizo la configuracion de la app para que muestre mensajes de alerta por inactividad o al estar en actividad | No se muestra si los mensajes de alerta fuera de la aplicacion | Validar configuraciones adicionales para que se puedan mostrar los mensajes de alerta fuera de la aplicacion
 
 Deuda técnica
 
@@ -29,8 +29,8 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU004](HU004) | Oscar Guerrero | No se continuo |  | se valiara documentacion y configuracion del aceletrometro mientras se apoya la deuda técnica 
-| [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad| no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
+| [HU008](HU008) | Oscar Guerrero | Se logra configurar las funcionalidades de edicion de informacion | no se logra solucuonar la deuda tecnica del HU001 y se solicita ayuda | se valiara documentacion y configuraciones de notificaciones de la HU004 mientras se apoya la deuda técnica 
+| [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad | no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
 
 Deuda técnica
 
@@ -49,8 +49,8 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU004](HU004) | Oscar Guerrero | Validacion de las notofocaciones de movimientos con el dispositivo movil | solo esta tomando movimientos de giroscopio que son "bruscos" mas aun no toma el acelerometro | verificación de configuracionpara que tome sensores de movimiento y traslado de punto A a punto B
-| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes que cambian muy rapido | Verificar si hay forma de generar mensajes de mayor lapso.
+| [HU008](HU008) | Oscar Guerrero | Se hacen configuraciones de edicion de cuenta | muestra errores tecnicos | hacer verificación de documentacion para validar si se pasaron detalles por alto.
+| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes que cambian muy rapido | Verificar si hay forma de generar mensajes de mayor lapso, y forma de tomar los movimientos de traslado si son muy lentos.
 
 Deuda técnica
 
@@ -66,10 +66,6 @@ Asistentes:
 
 * Oscar Guerrero (desarrollador)
 * Ángel Galeano (desarrollador)
-
-Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
--- | -- | -- | -- | -- 
-| [HU004](HU004) | Ángel Galeano |  |  | Se iniciara a realizar historia de usuario en conjunto para poder hacer las pruebas correspondientes
 
 Deuda técnica
 
