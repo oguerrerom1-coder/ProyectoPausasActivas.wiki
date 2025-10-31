@@ -29,14 +29,14 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU008](HU008) | Oscar Guerrero | Se logra configurar las funcionalidades de edicion de informacion | no se logra solucuonar la deuda tecnica del HU001 y se solicita ayuda | se valiara documentacion y configuraciones de notificaciones de la HU004 mientras se apoya la deuda técnica 
-| [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad | no los esta mostrando | apoyar deuda tecnica que ha generado incosnistencia
+| [HU008](HU008) | Oscar Guerrero | Se logra configurar las funcionalidades de edición de información | no se logra solucionar la deuda técnica del HU001 | se validara documentación y configuraciones de notificaciones de la HU004 mientras se apoya la deuda técnica 
+| [HU004](HU004) | Ángel Galeano | Se intenta configurar la app para que muestre mensajes de alerta por inactividad | no los esta mostrando | apoyar deuda técnica que ha generado inconsistencia
 
 Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube para que se pueda utilizar potsgres porque estabamos usando firebase | Presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicinlaes.
+| [HU001](HU001) | Oscar Guerrero | configuraciones de la base de datos en nube para que se pueda utilizar potsgres porque estábamos usando firebase | Presento inconvenientes porque no estaba haciendo las conexiones | validar si faltan configuraciones adicionales.
 
 #### Daily No. 2
 
@@ -49,8 +49,8 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU008](HU008) | Oscar Guerrero | Se hacen configuraciones de edicion de cuenta | muestra errores tecnicos | hacer verificación de documentacion para validar si se pasaron detalles por alto.
-| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre el en la aplicacion cuando hay movimiento del celular | Genera mensajes que cambian muy rapido | Verificar si hay forma de generar mensajes de mayor lapso, y forma de tomar los movimientos de traslado si son muy lentos.
+| [HU008](HU008) | Oscar Guerrero | Se hacen configuraciones de edición de cuenta | muestra errores técnicos | Hacer verificación de documentación para validar si se pasaron detalles por alto.
+| [HU004](HU004) | Ángel Galeano | Codificación para que se muestre en la aplicación cuando hay movimiento del celular | Genera mensajes que cambian muy rápido | Verificar si hay forma de generar mensajes de mayor lapso, y forma de tomar los movimientos de traslado si son muy lentos.
 
 Deuda técnica
 
@@ -71,5 +71,5 @@ Deuda técnica
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU001](HU001) | Oscar Guerrero | no se realizó |  | validar documentacoones de como cambiar a la base de datos en nube
+| [HU001](HU001) | Oscar Guerrero | no se realizó |  | validar documentaciones de como cambiar a la base de datos en nube
 
