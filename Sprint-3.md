@@ -66,6 +66,8 @@ Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer?
 -- | -- | -- | -- | -- 
 | [HU003](HU003) | Oscar Guerrero |  | | Se define realizar esta historia de usuario  
 | [HU005](HU005) | Ángel Galeano |  |  | Se define realizar esta historia de usuario
+| [HU006](HU006) | Ángel Galeano |  | | Se define realizar esta historia de usuario
+| [HU007](HU007) | Oscar Guerrero |  | | Se define realizar esta historia de usuario
 
 Deuda técnica
 
