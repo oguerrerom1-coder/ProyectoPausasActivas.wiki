@@ -1,6 +1,6 @@
 #### Daily No. 4
 
-Fecha y hora: x-x-2025 10:30 am
+Fecha y hora: x-x-2025 x:x am
 
 Asistentes:
 
@@ -9,12 +9,14 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero |  | | Se define realizar esta historia de usuario  
-| [HU005](HU005) | Ángel Galeano |  |  | Se define realizar esta historia de usuario
+| [HU003](HU003) | Oscar Guerrero | se permite ver y muestra notificaciones | se muestra que hace notificaciones sin tomar en cuenta los horarios configurados | validar otras configuraciones para que sea correcto o dado el caso solicitar ayuda
+| [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
+| [HU006](HU006) | Ángel Galeano | configurar para que muestre los reportes de las actividades confirmadas | | hacer pruebas  
+| [HU007](HU007) | Oscar Guerrero | al estar en periodos de inactividad muestra mensajes de recomendaciones sin incidente  |  |
 
 #### Daily No. 3
 
-Fecha y hora: x-x-2025 10:00 pm
+Fecha y hora: 4-11-2025 8:00 am
 
 Asistentes:
 
@@ -23,12 +25,14 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero |  | | Se define realizar esta historia de usuario  
-| [HU005](HU005) | Ángel Galeano |  |  | Se define realizar esta historia de usuario
-
+| [HU003](HU003) | Oscar Guerrero | se permite ver y muestra notificaciones | se muestra que hace notificaciones sin tomar en cuenta los horarios configurados | validar otras configuraciones para que sea correcto o dado el caso solicitar ayuda
+| [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
+| [HU006](HU006) | Ángel Galeano | configurar para que muestre los reportes de las actividades confirmadas | | hacer pruebas  
+| [HU007](HU007) | Oscar Guerrero | al estar en periodos de inactividad muestra mensajes de recomendaciones sin incidente  |  |
+ 
 #### Daily No. 2
 
-Fecha y hora: x-x-2025 8:15 pm
+Fecha y hora: 28-10-2025 12:35 mm
 
 Asistentes:
 
@@ -37,8 +41,10 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero |  | | Se define realizar esta historia de usuario  
-| [HU005](HU005) | Ángel Galeano |  |  | Se define realizar esta historia de usuario
+| [HU003](HU003) | Oscar Guerrero | ya permite mostrar los formatos horarios | no permite guardar aun los horarios configurados | validar como guardar esas configuraciones 
+| [HU005](HU005) | Ángel Galeano | Se agrega boton donde el usuario pueda confirmar que realizo la actividad |  | realizar pruebas de usuario
+| [HU006](HU006) | Ángel Galeano | no se ha iniciado | |   
+| [HU007](HU007) | Oscar Guerrero | configurar para que en periodos de inactividad muestre mensajes de recomendacion |  | validar pruebas 
 
 Deuda técnica
 
