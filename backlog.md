@@ -32,5 +32,6 @@ Código | Nombre | PHU | Sprint 3 | Responsable
 -- | -- | -- | -- | --
 | [HU003](HU003) | Configuración de horarios | XL | X | Oscar
 | [HU005](HU005) | Registro de actividad física | XL | X | Angel
-| [HU007](HU007) | Recomendaciones de pausas activas | XL | X | Angel/Oscar  
+| [HU006](HU006) | Reportes de progreso | XL | X | Angel
+| [HU007](HU007) | Recomendaciones de pausas activas | XL | X | Oscar  
 
