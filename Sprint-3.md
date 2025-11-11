@@ -25,7 +25,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero | se permite ver y muestra notificaciones | se muestra que hace notificaciones sin tomar en cuenta los horarios configurados | validar otras configuraciones para que sea correcto o dado el caso solicitar ayuda
+| [HU003](HU003) | Oscar Guerrero | Se permite configurar y muestra notificaciones | se muestra notificaciones sin tomar en cuenta los horarios configurados | validar otras configuraciones para que sea correcto o dado el caso solicitar ayuda
 | [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
 | [HU006](HU006) | Ángel Galeano | configurar para que muestre los reportes de las actividades confirmadas | | hacer pruebas  
 | [HU007](HU007) | Oscar Guerrero | al estar en periodos de inactividad muestra mensajes de recomendaciones sin incidente  |  |
@@ -41,7 +41,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero | ya permite mostrar los formatos horarios | no permite guardar aun los horarios configurados | validar como guardar esas configuraciones 
+| [HU003](HU003) | Oscar Guerrero | Ya permite mostrar los formatos horarios | no permite guardar aun los horarios configurados | validar como guardar esas configuraciones 
 | [HU005](HU005) | Ángel Galeano | Se agrega boton donde el usuario pueda confirmar que realizo la actividad |  | realizar pruebas de usuario
 | [HU006](HU006) | Ángel Galeano | no se ha iniciado | |   
 | [HU007](HU007) | Oscar Guerrero | configurar para que en periodos de inactividad muestre mensajes de recomendacion |  | validar pruebas 
