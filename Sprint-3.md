@@ -1,6 +1,6 @@
-#### Daily No. 4
+#### Daily No. 5
 
-Fecha y hora: x-x-2025 x:x am
+Fecha y hora: 16-11-2025 11:15 am
 
 Asistentes:
 
@@ -9,10 +9,26 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero | se permite ver y muestra notificaciones | se muestra que hace notificaciones sin tomar en cuenta los horarios configurados | validar otras configuraciones para que sea correcto o dado el caso solicitar ayuda
+| [HU003](HU003) | Oscar Guerrero | Se valida configuraciones por parte de Angel | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | Se evalua posibilidad de retirar esta hstoria de usuario y manejar esta configuracion con la mejora de la HU004 (notificaciones de inactividad
 | [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
-| [HU006](HU006) | Ángel Galeano | configurar para que muestre los reportes de las actividades confirmadas | | hacer pruebas  
-| [HU007](HU007) | Oscar Guerrero | al estar en periodos de inactividad muestra mensajes de recomendaciones sin incidente  |  |
+| [HU006](HU006) | Ángel Galeano | Muestra reporte de las activiades que se registran como realizadas con el tiempo de la ultima actividad registrada | | verificar que datos adicionales se puedan tener.  
+| [HU007](HU007) | Oscar Guerrero | Validar congiguraciones para que genere recomendaciones cuando la aplicacion no esta activa en primer plano | no permite generar las recomendaciones | validar configuraciones adicionales
+
+#### Daily No. 4
+
+Fecha y hora: 13-11-2025 10:15 am
+
+Asistentes:
+
+* Oscar Guerrero (desarrollador)
+* Ángel Galeano (desarrollador)
+
+Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
+-- | -- | -- | -- | -- 
+| [HU003](HU003) | Oscar Guerrero | validar nuevas configuraciones para que no muestre notificaciones en horarios configurados | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | apoyar mejora en la configiracion funcional de la historia [HU004](HU004) para que sea mas clara y funcional y solicitar ayuda
+| [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
+| [HU006](HU006) | Ángel Galeano | Muestra reporte de las activiades que se registran como realizadas segun la HU005 (registro de actividad) | | validar que muestre informacion relevante  
+| [HU007](HU007) | Oscar Guerrero | Al estar en periodos de inactividad muestra mensajes de recomendaciones sin incidente  |  | validar si se puede hacer estas recomendaciones sin tener la aplicacion activa
 
 #### Daily No. 3
 
