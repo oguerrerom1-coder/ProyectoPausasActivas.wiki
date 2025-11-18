@@ -1,4 +1,4 @@
-Aplicación móvil llamada MoveU dirigida a estudiantes de ingeniería de sistemas para prevenir el sedentrismo.
+Aplicación móvil llamada MoveU dirigida a estudiantes universitarios para prevenir el sedentarismo.
 
 |Integrantes|Correo|Rol|
 |-|-|-|
