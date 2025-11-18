@@ -8,5 +8,5 @@ Código | Descripción resumida | Rol | Usuario funcional
 | [RF4](RF4) | Almacenar y mostrar historial de actividad/inactividad del usuario. | Sistema | Estudiante universitario
 | [RF5](RF5) | x | Sistema | Estudiante universitario
 | [RF6](RF6) | Detectar y registrar inactividad prolongada, enviando notificaciones cuando sea necesario. | Sistema | Estudiante universitario
-| [RF7](RF7) | Generar recomendaciones personalizadas (según clima, horarios y actividad). | Sistema | Estudiante universitario
-| [RF8](RF8) | Mostrar al usuario un resumen y progreso en la reducción del sedentarismo. | Sistema | Estudiante universitario 
+| [RF7](RF7) |x | Sistema | Estudiante universitario
+| [RF8](RF8) | x | Sistema | Estudiante universitario 
