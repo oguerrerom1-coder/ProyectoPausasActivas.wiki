@@ -7,8 +7,17 @@ Ante esta problemática, surge la necesidad de desarrollar soluciones tecnológi
 Con base en lo anterior, la aplicación realizará las siguientes funciones principales:
 
 1. Registro de usuarios.
-2. Edición y actualización de horarios académicos.
-3. Identificación de jornadas prolongadas de inactividad.
-4. Envío de notificaciones al usuario con recomendaciones personalizadas para mantenerse activo.
+2. Inicio de sesión.
+3. Detección de inactividad.
+4. Envío de notificaciones.
+5. Modo descanso / No molestar.
+6. Perfil del usuario.
+7. Reportes de actividad.
+8. Barra de progreso de metas diarias.
+9. Sistema de navegación por pestañas
+Acceso rápido a:
+* Home
+* Perfil
+* Reportes
 
 Para el desarrollo de este proyecto se implementará la metodología Scrum, organizando el trabajo en tres sprints. Se realizarán reuniones de seguimiento cada tres días para validar los avances y asegurar el cumplimiento de los entregables en cada fase.
