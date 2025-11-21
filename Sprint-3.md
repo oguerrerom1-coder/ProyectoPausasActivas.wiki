@@ -24,7 +24,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero | validar nuevas configuraciones para que no muestre notificaciones en horarios configurados | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | 
+| [HU003](HU003) | Oscar Guerrero | validar nuevas configuraciones para que no muestre notificaciones en horarios configurados | aún se muestra notificaciones sin tomar en cuenta los horarios configurados |Angel toma la HU003 para apoyar
 | [HU006](HU006) | Ángel Galeano | Se implemento en el apartado de reportes un contador de pausas registradas que va conectada a una barra que va cargando y se reinicia cada ves que llega a 10 pausas registradas, cada que llega a 10 pausas registradas el usuario sube de nivel  | | implementar un contador de ultima pausa activa y otro de tiempo activo en la app 
 
 
