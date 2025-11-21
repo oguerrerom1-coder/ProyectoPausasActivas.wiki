@@ -1,6 +1,6 @@
 #### Daily No. 6
 
-Fecha y hora: 16-11-2025 11:15 am
+Fecha y hora: 18-11-2025 16:00 pm
 
 Asistentes:
 
@@ -8,8 +8,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Ángel Galeano |se agrego el apartado para que el usuario pueda ingresar las horas para que lleguen notificaciones  |No se están guardando las horas | Solucionar el problema de que las horas no se guarden
-
+| [HU003](HU003) | Ángel Galeano |Se soluciono el problema de que no se guardaban las horas | | Implementar un calendario para que el usuario pueda elegir los días y las horas en las que quiere que le lleguen notificaciones
 
 #### Daily No. 5
 
