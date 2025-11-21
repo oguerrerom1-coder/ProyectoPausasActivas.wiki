@@ -9,7 +9,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU008](HU008) | Oscar Guerrero | verificación de configuraciones de edición de cuenta ya realizadas previamente y los apoyo a la HU004 | no se presento inconvenientes | apoyar deuda técnica  
+| [HU007](HU007) | Oscar Guerrero | verificación de configuraciones de edición de cuenta ya realizadas previamente y los apoyo a la HU004 | no se presento inconvenientes | apoyar deuda técnica  
 | [HU004](HU004) | Ángel Galeano | Se realizo la configuración de la app para que muestre mensajes de alerta por inactividad. | No se muestra los mensajes de alerta fuera de la aplicación | Validar configuraciones adicionales para que se puedan mostrar los mensajes de alerta fuera de la aplicación
 
 Deuda técnica
