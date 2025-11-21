@@ -1,3 +1,16 @@
+#### Daily No. 6
+
+Fecha y hora: 16-11-2025 11:15 am
+
+Asistentes:
+
+* Ángel Galeano (desarrollador)
+
+Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
+-- | -- | -- | -- | -- 
+| [HU003](HU003) | Ángel Galeano |se agrego el apartado para que el usuario pueda ingresar las horas para que lleguen notificaciones  |No se están guardando las horas | Solucionar el problema de que las horas no se guarden
+
+
 #### Daily No. 5
 
 Fecha y hora: 16-11-2025 11:15 am
