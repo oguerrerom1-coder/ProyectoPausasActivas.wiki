@@ -7,6 +7,6 @@ Código | Descripción resumida | Rol | Usuario funcional
 | RF-3 | Gestión del perfil, incluye la edición de  nombre, identificación, teléfono, contraseña, horarios de clase y preferencias de notificaciones. | Usuario | Estudiante universitario
 | RF-4 |Notificaciones de inactividad, el sistema por medio de los sensores del teléfono detecta si el usuario esta activo o inactivo y envía una notificación para hacer una pausa activa. | Sistema | Estudiante universitario
 | RF-5 | Registro de actividad física, en los mensajes de inactividad el usuario podrá registrar cuando hace la pausa activa.  | Sistema | Estudiante universitario
-| RF-6 |  | Sistema | Estudiante universitario
+| RF-6 |  Reportes de progreso, el usuario podrá ver el nivel que se encuentra dependiendo de la cantidad de pausas activa registradas  | Sistema | Estudiante universitario
 | RF-7 || Usuario | Estudiante universitario
 | RF-8 | x | Sistema | Estudiante universitario 
