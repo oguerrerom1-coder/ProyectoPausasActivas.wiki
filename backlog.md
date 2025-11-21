@@ -8,8 +8,8 @@ Código | Nombre | PHU
 | [HU004](HU004) | Notificaciones de inactividad | XXL |  
 | [HU005](HU005) | Registro de actividad física | XL |  
 | [HU006](HU006) | Reportes de progreso | XL |  
-| [HU007](HU007) | Recomendaciones de pausas activas | XL |  
-| [HU008](HU008) | Modificacion de cuenta | XL | 
+| [HU007](HU007) | Modificación de cuenta | XL |  
+
 
 
 #### Sprint Backlog 1
