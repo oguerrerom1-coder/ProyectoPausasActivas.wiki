@@ -12,7 +12,7 @@ Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer?
 | [HU003](HU003) | Oscar Guerrero | Se valida configuraciones por parte de Ángel | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | Se evalúa posibilidad de retirar esta historia de usuario y manejar esta configuración con la mejora de la HU004 (notificaciones de inactividad
 | [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
 | [HU006](HU006) | Ángel Galeano | Muestra reporte de las actividades que se registran como realizadas con el tiempo de la ultima actividad registrada | | verificar que datos adicionales se puedan tener.  
-| [HU007](HU007) | Oscar Guerrero | Validar configuraciones para que genere recomendaciones cuando la aplicación no esta activa en primer plano | no permite generar las recomendaciones | validar configuraciones adicionales
+
 
 #### Daily No. 4
 
