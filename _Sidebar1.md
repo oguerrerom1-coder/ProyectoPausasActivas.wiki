@@ -1,6 +1,6 @@
 # Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
-* [Diagrama de despliegue](Diagrama de despliegue)
+* [Diagrama de despliegue](Diagrama-de-despliegue)
 ---------
 # Análisis
 * [Requerimientos](requerimientos)
