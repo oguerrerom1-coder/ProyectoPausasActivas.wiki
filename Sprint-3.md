@@ -9,7 +9,7 @@ Asistentes:
 
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
-| [HU003](HU003) | Oscar Guerrero | Se valida configuraciones por parte de Ángel | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | Se evalúa posibilidad de retirar esta historia de usuario y manejar esta configuración con la mejora de la HU004 (notificaciones de inactividad
+| [HU003](HU003) | Ángel Galeano |se agrego el apartado para que el usuario pueda ingresar las horas para que lleguen notificaciones  |No se están guardando las horas | Solucionar el problema de que las horas no se guarden
 | [HU006](HU006) | Ángel Galeano |Se agrego el contador de ultima pausa activa (cada que el usuario registra una pausa activa el contador se reinicia) y el contador de tiempo activo en la app(este se reinicia cuando se cierra la app)  | |   
 
 
