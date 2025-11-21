@@ -4,7 +4,7 @@
 # Análisis
 * [Requerimientos](requerimientos)
 * [Historias de usuario](Historias-de-Usuario)
-* [Backlog](backlog)
+
 ---------
 # Desarrollo
 * [Backlog](backlog)
