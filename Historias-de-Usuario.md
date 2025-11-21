@@ -8,5 +8,4 @@ Código | Nombre | Descripción resumida
 | [HU004](HU004) | Notificaciones de inactividad | Como estudiante universitario, quiero recibir notificaciones de inactividad para adaptar el aplicativo a mis necesidades y hábitos de estudio.
 | [HU005](HU005) | Registro de actividad física | Como estudiante universitario quiero registrar las actividades físicas que realizó para llevar un control de mi progreso y mejorar mis hábitos.
 | [HU006](HU006) | Reportes de progreso | Como estudiante universitario quiero visualizar cuantas pausas activas llevo, cuanto tiempo llevo desde la ultima pausa activa registrada y cuanto tiempo llevo usando la aplicación (El conteo se reinicia cada vez que se cierra y abre la app).
-| [HU007](HU007) |  Recomendaciones de pausas activas | Como estudiante universitario quiero recibir recomendaciones de pausas activas y ejercicios breves para mejorar mi bienestar físico y prevenir los efectos del sedentarismo.
-| [HU008](HU008) |  Modificación de cuenta | Como estudiante universitario deseo poder modificar la información que ya tengo registrada.
+| [HU007](HU007) |  Modificación de cuenta | Como estudiante universitario deseo poder modificar la información que ya tengo registrada.
