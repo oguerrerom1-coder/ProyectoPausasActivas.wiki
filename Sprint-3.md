@@ -1,3 +1,17 @@
+#### Daily No. 7
+
+Fecha y hora: 20-11-2025 9:00 am
+
+Asistentes:
+
+* Ángel Galeano (desarrollador)
+
+Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
+-- | -- | -- | -- | -- 
+| [HU003](HU003) | Ángel Galeano |Se agrego el calendario donde el usuario elije los días y las horas en las que quiere que inicie y finalice las notificaciones de inactividad  |Las notificaciones aun no respetan los horarios guardados por el usuario | Solucionar el bloqueante 
+
+
+
 #### Daily No. 6
 
 Fecha y hora: 18-11-2025 16:00 pm
