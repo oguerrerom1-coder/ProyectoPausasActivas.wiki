@@ -3,7 +3,7 @@
 Código | Descripción resumida | Rol | Usuario funcional
 -- | -- | -- | --
 | [RF1](RF1) | Registrar cuenta ingresando nombre, correo, identificación, teléfono y contraseña. | Usuario | Estudiante universitario
-| [RF2](RF2) |Iniciar sesión del usuario ingresando usuario y contraseña  | Usuario | Estudiante universitario
+| [RF2](RF2) |Iniciar sesión del usuario ingresando correo y contraseña  | Usuario | Estudiante universitario
 | [RF3](RF3) | x | Usuario | Estudiante universitario
 | [RF4](RF4) | Almacenar y mostrar historial de actividad/inactividad del usuario. | Sistema | Estudiante universitario
 | [RF5](RF5) | x | Sistema | Estudiante universitario
