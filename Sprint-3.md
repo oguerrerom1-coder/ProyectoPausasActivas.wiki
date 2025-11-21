@@ -10,8 +10,7 @@ Asistentes:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU003](HU003) | Oscar Guerrero | Se valida configuraciones por parte de Ángel | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | Se evalúa posibilidad de retirar esta historia de usuario y manejar esta configuración con la mejora de la HU004 (notificaciones de inactividad
-| [HU005](HU005) | Ángel Galeano | Se se validan pruebas sin incidentes |  | 
-| [HU006](HU006) | Ángel Galeano | Muestra reporte de las actividades que se registran como realizadas con el tiempo de la ultima actividad registrada | | verificar que datos adicionales se puedan tener.  
+| [HU006](HU006) | Ángel Galeano |Se agrego el contador de ultima pausa activa (cada que el usuario registra una pausa activa el contador se reinicia) y el contador de tiempo activo en la app(este se reinicia cuando se cierra la app)  | |   
 
 
 #### Daily No. 4
@@ -26,7 +25,7 @@ Asistentes:
 Código H.U. | Desarrollador | Que hice? | Bloqueantes? | Que va a hacer? 
 -- | -- | -- | -- | -- 
 | [HU003](HU003) | Oscar Guerrero | validar nuevas configuraciones para que no muestre notificaciones en horarios configurados | aún se muestra notificaciones sin tomar en cuenta los horarios configurados | apoyar mejora en la configuración funcional de la historia [HU004](HU004) para que sea mas clara y funcional y solicitar ayuda
-| [HU006](HU006) | Ángel Galeano | Se implemento en el apartado de reportes un contador de pausas registradas que va conectada a una barra que va cargando y se reinicia cada ves que llega a 10 pausas registradas, cada que llega a 10 pausas registradas el usuario sube de nivel  | | validar que muestre información relevante  
+| [HU006](HU006) | Ángel Galeano | Se implemento en el apartado de reportes un contador de pausas registradas que va conectada a una barra que va cargando y se reinicia cada ves que llega a 10 pausas registradas, cada que llega a 10 pausas registradas el usuario sube de nivel  | | implementar un contador de ultima pausa activa y otro de tiempo activo en la app 
 
 
 #### Daily No. 3
