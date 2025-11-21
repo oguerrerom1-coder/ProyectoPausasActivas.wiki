@@ -5,8 +5,8 @@ Código | Descripción resumida | Rol | Usuario funcional
 | RF-1 | Registrar cuenta ingresando nombre, correo, identificación, teléfono y contraseña. | Usuario | Estudiante universitario
 | RF-2 |Iniciar sesión del usuario ingresando correo y contraseña  | Usuario | Estudiante universitario
 | RF-3 | Gestión del perfil, incluye la edición de  nombre, identificación, teléfono, contraseña, horarios de clase y preferencias de notificaciones. | Usuario | Estudiante universitario
-| RF-4 | | Sistema | Estudiante universitario
-| RF-5 | x | Sistema | Estudiante universitario
+| RF-4 |Notificaciones de inactividad, el sistema por medio de los sensores del teléfono detecta si el usuario esta activo o inactivo y envía una notificación para hacer una pausa activa. | Sistema | Estudiante universitario
+| RF-5 | Registro de actividad física,| Sistema | Estudiante universitario
 | RF-6 |  | Sistema | Estudiante universitario
 | RF-7 || Usuario | Estudiante universitario
 | RF-8 | x | Sistema | Estudiante universitario 
