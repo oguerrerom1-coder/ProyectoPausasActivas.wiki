@@ -1,4 +1,4 @@
-Aplicación móvil llamada MoveU dirigida a estudiantes universitarios para prevenir el sedentarismo.
+MoveU es un proyecto enfocado a estudiantes universitarios para ayudar a prevenir el sedentarismo por medio de las pausas activas de forma fácil e intuitiva. 
 
 |Integrantes|Correo|Rol|
 |-|-|-|
