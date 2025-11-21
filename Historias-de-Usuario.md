@@ -2,7 +2,7 @@
 
 Código | Nombre | Descripción resumida 
 -- | -- | -- 
-| [HU001](HU001) | Registro en la aplicación | Como estudiante universitario quiero registrarme en la aplicación con mis datos personales y académicos para poder acceder a un plan personalizado que me ayude a prevenir la inactividad prolongada.
+| [HU001](HU001) | Registro en la aplicación | Como estudiante universitario quiero registrarme en la aplicación con mis datos personales para poder acceder a la aplicación
 | [HU002](HU002) | Inicio de sesión | Como estudiante universitario quiero ingresar a la aplicación con mis datos registrados.
 | [HU003](HU003) | horarios de clase | Como estudiante universitario quiero elegir los días y las horas de inicio a fin para que me lleguen notificaciones de inactividad.
 | [HU004](HU004) | Notificaciones de inactividad | Como estudiante universitario, quiero recibir notificaciones de inactividad para adaptar el aplicativo a mis necesidades y hábitos de estudio.
