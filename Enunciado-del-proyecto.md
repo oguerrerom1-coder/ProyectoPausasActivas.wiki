@@ -13,11 +13,4 @@ Con base en lo anterior, la aplicación realizará las siguientes funciones prin
 5. Modo descanso / No molestar.
 6. Perfil del usuario.
 7. Reportes de actividad.
-8. Barra de progreso de metas diarias.
-9. Sistema de navegación por pestañas
-Acceso rápido a:
-* Home
-* Perfil
-* Reportes
-
 Para el desarrollo de este proyecto se implementará la metodología Scrum, organizando el trabajo en tres sprints. Se realizarán reuniones de seguimiento cada tres días para validar los avances y asegurar el cumplimiento de los entregables en cada fase.
